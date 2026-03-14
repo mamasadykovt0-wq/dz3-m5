@@ -9,3 +9,4 @@ router.register('types', TypeViewSet)
 urlpatterns = [
     path('', include(router.urls)),
 ]
+
